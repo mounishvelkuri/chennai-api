@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Marina Beach",
+    "type": "Beach",
+    "address": "Marina Beach, Chennai",
+    "map": "https://www.google.com/maps/place/Marina+Beach,+Chennai/"
+  },
+  {
+    "name": "Kapaleeshwarar Temple",
+    "type": "Temple",
+    "address": "Mylapore, Chennai",
+    "map": "https://www.google.com/maps/place/Kapaleeshwarar+Temple/"
+  },
+  {
+    "name": "guindy national park",
+    "type": "Beach",
+    "address": "Marina Beach, Chennai",
+    "map": "https://www.google.com/maps/place/Marina+Beach,+Chennai/"
+  },
+  {
+    "name": "Kapaleeshwarar Temple",
+    "type": "Temple",
+    "address": "Mylapore, Chennai",
+    "map": "https://www.google.com/maps/place/Kapaleeshwarar+Temple/"
+  },
+  {
+    "name": "Marina Beach",
+    "type": "Beach",
+    "address": "Marina Beach, Chennai",
+    "map": "https://www.google.com/maps/place/Marina+Beach,+Chennai/"
+  },
+  {
+    "name": "Kapaleeshwarar Temple",
+    "type": "Temple",
+    "address": "Mylapore, Chennai",
+    "map": "https://www.google.com/maps/place/Kapaleeshwarar+Temple/"
+  },
+  {
+    "name": "Marina Beach",
+    "type": "Beach",
+    "address": "Marina Beach, Chennai",
+    "map": "https://www.google.com/maps/place/Marina+Beach,+Chennai/"
+  },
+  {
+    "name": "Kapaleeshwarar Temple",
+    "type": "Temple",
+    "address": "Mylapore, Chennai",
+    "map": "https://www.google.com/maps/place/Kapaleeshwarar+Temple/"
+  }
+]
